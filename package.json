@@ -54,7 +54,7 @@
     "globals": "^17.13.0",
     "lint-staged": "^17.6.3",
     "prettier": "^3.9.10",
-    "semantic-release": "^25.0.5",
+    "semantic-release": "^26.0.1",
     "simple-progress-webpack-plugin": "^2.0.0",
     "terser-webpack-plugin": "^5.6.1",
     "thread-loader": "^4.0.4",
